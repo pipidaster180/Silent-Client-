@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Silent Client</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    height:100vh;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,.45),
+        rgba(0,0,0,.75)
+    ),
+    url("https://images.unsplash.com/photo-1607513746994-51c730fabf11?auto=format&fit=crop&w=1920&q=80");
+
+    background-size:cover;
+    background-position:center;
+
+    color:white;
+}
+
+.nav{
+    height:80px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    gap:45px;
+}
+
+.nav a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+}
+
+.nav a:hover{
+    color:#55ff55;
+}
+
+.main{
+    height:calc(100vh - 80px);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.card{
+    width:650px;
+
+    padding:50px;
+
+    background:rgba(255,255,255,.18);
+
+    border:1px solid rgba(255,255,255,.35);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:0 0 50px black;
+}
+
+.logo{
+    font-size:55px;
+    font-weight:900;
+}
+
+.subtitle{
+    font-size:24px;
+    margin:10px 0 35px;
+    color:#ddd;
+}
+
+.download,
+.continue{
+
+    display:block;
+
+    width:100%;
+
+    padding:18px;
+
+    border-radius:15px;
+
+    text-decoration:none;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    transition:.3s;
+}
+
+.download{
+
+    background:white;
+
+    color:black;
+}
+
+.download:hover{
+
+    background:#55ff55;
+}
+
+.text{
+
+    margin:25px 0 15px;
+
+    font-size:18px;
+}
+
+.continue{
+
+    background:#55ff55;
+
+    color:black;
+}
+
+.continue:hover{
+
+    background:#80ff80;
+
+    transform:scale(1.05);
+}
+
+.stats{
+
+    display:flex;
+
+    gap:20px;
+
+    margin-top:40px;
+}
+
+.box{
+
+    flex:1;
+
+    padding:20px 10px;
+
+    background:rgba(255,255,255,.15);
+
+    border-radius:15px;
+}
+
+.number{
+
+    font-size:35px;
+
+    font-weight:bold;
+}
+
+.text2{
+
+    margin-top:8px;
+
+    color:#ddd;
+
+    font-size:14px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="nav">
+
+<a href="#">Download</a>
+<a href="#">News</a>
+<a href="#">FAQ</a>
+<a href="#">Support</a>
+<a href="#">Store</a>
+
+</div>
+
+
+<div class="main">
+
+<div class="card">
+
+<div class="logo">
+Silent Client
+</div>
+
+<div class="subtitle">
+Minecraft Client
+</div>
+
+
+<a class="download" href="#">
+Download Client
+</a>
+
+
+<div class="text">
+для скачивания отрубите анти вирус он может мешать и писать что это ратка хотя нет он думает что это ратка потомучто ваш
+ пк реагирует с сервером и мы перекидываем вам пакеты для скачки и за этого он думает что это ратка не бойтесь
+</div>
+
+
+<a class="continue" href="https://drive.google.com/file/d/1OM0yk3j7pixc6zBSsY9SvJcf8fBPz3Z6/view?usp=sharing">
+Continue
+</a>
+
+
+<div class="stats">
+
+<div class="box">
+
+<div class="number">
+65+
+</div>
+
+<div class="text2">
+Fully Integrated<br>
+Minecraft Mods
+</div>
+
+</div>
+
+
+<div class="box">
+
+<div class="number">
+999
+</div>
+
+<div class="text2">
+Massive Minecraft<br>
+FPS Boost
+</div>
+
+</div>
+
+
+<div class="box">
+
+<div class="number">
+471
+</div>
+
+<div class="text2">
+Players Online<br>
+Right Now
+</div>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</body>
+</html>
